@@ -241,6 +241,13 @@ export const PlaybackControls: React.FC = () => {
             ))}
           </div>
         </div>
+
+        <a
+          href="https://www.usethisweb.com/"
+          className="self-center text-[10px] font-mono text-zinc-400 hover:text-white transition-colors"
+        >
+          Part of Use This Web
+        </a>
       </div>
     </footer>
   );
